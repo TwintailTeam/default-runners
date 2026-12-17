@@ -1,0 +1,12 @@
+display_name: "Proton (UMU)"
+aarch64_supported: true
+maintainer:
+  name: "Open Wine Components"
+  source_url: "https://github.com/Open-Wine-Components/umu-proton"
+  website_url: "https://openwinecomponents.org"
+paths:
+  main_binary: "proton"
+  tool_manifest_file: "toolmanifest.vdf"
+  compatibility_tool_file: "compatibilitytool.vdf"
+  version_file: "version"
+  tracked_files_file: "proton_3.7_tracked_files"

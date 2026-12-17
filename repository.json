@@ -1,0 +1,57 @@
+{
+  "version": 2,
+  "name": "Default Runners",
+  "description": "Repository of Linux runners officially provided by TwintailTeam",
+  "authors": [
+    "TwintailTeam"
+  ],
+  "manifests": [
+    "proton_cachyos.ttm",
+    "proton_twintail.ttm",
+    "proton_ge.ttm",
+    "proton_vanilla.ttm",
+    "proton_em.ttm",
+    "proton_umu.ttm",
+    "proton_wineland.ttm",
+    "proton_dw.ttm",
+    "proton_anime.ttm"
+  ],
+  "entries": [
+    {
+      "display_name": "Proton (CachyOS)",
+      "id": "proton_cachyos"
+    },
+    {
+      "display_name": "Proton (Twintail)",
+      "id": "proton_twintail"
+    },
+    {
+      "display_name": "Proton (GE)",
+      "id": "proton_ge"
+    },
+    {
+      "display_name": "Proton (Vanilla)",
+      "id": "proton_vanilla"
+    },
+    {
+      "display_name": "Proton (EM)",
+      "id": "proton_em"
+    },
+    {
+      "display_name": "Proton (UMU)",
+      "id": "proton_umu"
+    },
+    {
+      "display_name": "Proton (Wineland)",
+      "id": "proton_wineland"
+    },
+    {
+      "display_name": "Proton (DW)",
+      "id": "proton_dw"
+    },
+    {
+      "display_name": "Proton (Anime)",
+      "id": "proton_anime"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+display_name: "Proton (CachyOS)"
+aarch64_supported: true
+maintainer:
+  name: "CachyOS"
+  source_url: "https://github.com/CachyOS/proton-cachyos"
+  website_url: "https://cachyos.org"
+  community_url: "https://discord.gg/cachyos-862292009423470592"
+paths:
+  main_binary: "proton"
+  tool_manifest_file: "toolmanifest.vdf"
+  compatibility_tool_file: "compatibilitytool.vdf"
+  version_file: "version"
+  tracked_files_file: "proton_3.7_tracked_files"
+features:
+  optiscaler: true
+  hdr: true
+  low_latency_layer: true
+  local_shader_cache: true
+  wine_wayland: true
+  dlss_upgrade: true
+  fsr4_upgrade: true
+  dxvk_lowlatency: true
+  dxvk_sarek: true
+  xess_upgrade: true
+  ffx3_upgrade: true
+  ffx4_upgrade: true
+  wine_fullscreen_fsr: true
+  wayland_primary_monitor: true
+  optiscaler_config: true
+  optiscaler_dll_name: true

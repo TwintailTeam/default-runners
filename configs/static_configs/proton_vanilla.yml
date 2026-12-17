@@ -1,0 +1,21 @@
+display_name: "Proton (Vanilla)"
+aarch64_supported: true
+maintainer:
+  name: "loathingKernel"
+  source_url: "https://github.com/loathingKernel/Proton"
+paths:
+  main_binary: "proton"
+  tool_manifest_file: "toolmanifest.vdf"
+  compatibility_tool_file: "compatibilitytool.vdf"
+  version_file: "version"
+  tracked_files_file: "proton_3.7_tracked_files"
+features:
+  optiscaler: true
+  local_shader_cache: true
+  dlss_upgrade: true
+  fsr4_upgrade: true
+  dxvk_lowlatency: true
+  dxvk_sarek: true
+  xess_upgrade: true
+  ffx3_upgrade: true
+  ffx4_upgrade: true

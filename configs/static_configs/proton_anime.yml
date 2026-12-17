@@ -1,0 +1,55 @@
+display_name: "Proton (Anime)"
+aarch64_supported: true
+maintainer:
+  name: "MrLGamer"
+  source_url: "https://github.com/MrLGamer/proton-anime"
+  website_url: "https://www.youtube.com/@MrLGamer"
+  community_url: "https://discord.gg/AGMG"
+paths:
+  main_binary: "proton"
+  tool_manifest_file: "toolmanifest.vdf"
+  compatibility_tool_file: "compatibilitytool.vdf"
+  version_file: "version"
+  tracked_files_file: "proton_3.7_tracked_files"
+features:
+  optiscaler: true
+  hdr: true
+  low_latency_layer: true
+  local_shader_cache: true
+  wine_wayland: true
+  dlss_upgrade: true
+  fsr4_upgrade: true
+  mlfg_upgrade: true
+  xess_upgrade: true
+  x11_exclusive: true
+  wine_fullscreen_fsr: true
+  wayland_primary_monitor: true
+  optiscaler_config: true
+  optiscaler_dll_name: true
+  fsr3_upgrade: true
+feature_blacklist:
+  - PROTON_USE_XXMI
+  - PROTON_USE_GIMI
+  - PROTON_USE_GIMI_DEV
+  - PROTON_USE_SRMI
+  - PROTON_USE_ZZMI
+  - PROTON_USE_HIMI
+  - PROTON_USE_WWMI
+  - PROTON_USE_EFMI
+  - PROTON_XXMI_MODS_PATH
+  - PROTON_XXMI_LIBS
+  - PROTON_XXMI_DELAY
+  - PROTON_XXMI_HUNTING
+  - PROTON_XXMI_CACHE_SHADERS
+  - PROTON_XXMI_DUMP_SHADERS
+  - PROTON_XXMI_DEBUG_LOGGING
+  - PROTON_XXMI_CALLS_LOGGING
+  - PROTON_XXMI_MUTE_WARNINGS
+  - PROTON_KURO_KEEP_LAUNCHER
+  - PROTON_HSR_FPS
+  - PROTON_GI_FPS
+  - PROTON_NTE_HIDE_LAUNCHER
+  - PROTON_NTE_HIDE_LAUNCHER_TIMEOUT
+  - PROTON_WUWA_ENGINE_VARS
+  - PROTON_DNS_RETRY
+  - PROTON_DNS_PREWARM

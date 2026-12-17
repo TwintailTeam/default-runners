@@ -1,0 +1,24 @@
+providers:
+  - github
+http:
+  connect_timeout_ms: 10000
+  request_timeout_ms: 60000
+  retries: 5
+  retry_delay_ms: 750
+  user_agent: "mobius/1.0"
+repositories:
+  runners:
+    message: TwintailManifest
+    append:
+      field: runner_manifest.version_list
+      key: name
+    output:
+      version: 2
+      name: "Default Runners"
+      description: "Repository of Linux runners officially provided by TwintailTeam"
+      authors: ["TwintailTeam"]
+      manifests: "@manifests"
+      entries: "@entries"
+    entry:
+      display_name: "@name"
+      id: "@id"

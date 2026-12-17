@@ -1,0 +1,28 @@
+display_name: "Proton (Twintail)"
+aarch64_supported: true
+maintainer:
+  name: "TwintailTeam"
+  source_url: "https://github.com/TwintailTeam/proton-twintail"
+  website_url: "https://twintaillauncher.app"
+  community_url: "https://discord.gg/nDMJDwuj7s"
+paths:
+  main_binary: "proton"
+  tool_manifest_file: "toolmanifest.vdf"
+  compatibility_tool_file: "compatibilitytool.vdf"
+  version_file: "version"
+  tracked_files_file: "proton_3.7_tracked_files"
+features:
+  optiscaler: true
+  hdr: true
+  low_latency_layer: true
+  local_shader_cache: true
+  wine_wayland: true
+  dlss_upgrade: true
+  fsr4_upgrade: true
+  dxvk_lowlatency: true
+  dxvk_sarek: true
+  xess_upgrade: true
+  ffx3_upgrade: true
+  ffx4_upgrade: true
+  wine_fullscreen_fsr: true
+  wayland_primary_monitor: true

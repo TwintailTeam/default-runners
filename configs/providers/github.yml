@@ -1,0 +1,100 @@
+repository: runners
+vars:
+  api: "https://api.github.com"
+http:
+  user_agent: "mobius/1.0"
+  headers:
+    Accept: "application/vnd.github+json"
+    X-GitHub-Api-Version: "2022-11-28"
+regions:
+  global:
+    name: Global
+catalog:
+  mode: static
+  biz: "${entry}"
+  entries:
+    proton_cachyos:
+      vars:
+        repo: "CachyOS/proton-cachyos"
+        x86_64_asset: "slr-x86_64.tar.xz"
+        x86_64_validation: "slr-x86_64.sha512sum"
+        aarch64_asset: "slr-arm64.tar.xz"
+        aarch64_validation: "slr-arm64.sha512sum"
+        version_pattern: "\\d+\\.\\d+-\\d+"
+        version_template: "$0-proton-cachyos"
+    proton_twintail:
+      vars:
+        repo: "TwintailTeam/proton-twintail"
+        x86_64_asset: "slr-x86_64.tar.xz"
+        x86_64_validation: "slr-x86_64.sha512sum"
+        aarch64_asset: "slr-arm64.tar.xz"
+        aarch64_validation: "slr-arm64.sha512sum"
+        version_pattern: "\\d+\\.\\d+-\\d+"
+        version_template: "$0-proton-twintail"
+    proton_ge:
+      vars:
+        repo: "GloriousEggroll/proton-ge-custom"
+        x86_64_asset: ".tar.gz,name!~=aarch64"
+        x86_64_validation: ".sha512sum,name!~=aarch64"
+        aarch64_asset: "aarch64.tar.gz"
+        aarch64_validation: "aarch64.sha512sum"
+        version_pattern: "(\\d+)-(\\d+)"
+        version_template: "$1.$2-proton-ge"
+    proton_vanilla:
+      vars:
+        repo: "loathingKernel/Proton"
+        legacy_repos: "MrLGamer/Proton-Vanilla"
+        x86_64_asset: ".tar.xz,name!~=arm64"
+        x86_64_validation: ".sha512sum,name!~=arm64"
+        aarch64_asset: "arm64.tar.xz"
+        aarch64_validation: "arm64.sha512sum"
+        version_pattern: "\\d+\\.\\d+-\\w+"
+        version_template: "$0-proton-vanilla"
+    proton_em:
+      vars:
+        repo: "BananaWorks07/Proton"
+        x86_64_asset: ".tar.xz"
+        x86_64_validation: ".sha256sum"
+        aarch64_asset: ""
+        aarch64_validation: ""
+        version_pattern: "\\d+\\.\\d+-\\w+"
+        version_template: "$0-proton-em"
+    proton_umu:
+      vars:
+        repo: "Open-Wine-Components/umu-proton"
+        x86_64_asset: ".tar.gz,name!~=aarch64"
+        x86_64_validation: ".sha512sum,name!~=aarch64"
+        aarch64_asset: "aarch64.tar.gz"
+        aarch64_validation: "aarch64.sha512sum"
+        version_pattern: "\\d+\\.\\d+-\\w+"
+        version_template: "$0-proton-umu"
+    proton_wineland:
+      vars:
+        repo: "nanomatters/proton-salkim"
+        x86_64_asset: "x86_64.tar.xz"
+        x86_64_validation: "x86_64.sha512sum"
+        aarch64_asset: ""
+        aarch64_validation: ""
+        version_pattern: "\\d+\\.\\d+-\\d+"
+        version_template: "$0-proton-wineland"
+    proton_dw:
+      vars:
+        repo: "dawn-winery/dwproton-mirror"
+        x86_64_asset: "x86_64.tar.xz,name!~=torrent"
+        x86_64_validation: "x86_64.sha512sum"
+        aarch64_asset: ""
+        aarch64_validation: ""
+        version_pattern: "\\d+\\.\\d+-\\d+(?:-hotfix)?"
+        version_template: "$0-proton-dw"
+    proton_anime:
+      vars:
+        repo: "MrLGamer/proton-anime"
+        x86_64_asset: ".tar.gz,name!~=arm64"
+        x86_64_validation: ".sha512sum,name!~=arm64"
+        aarch64_asset: "arm64.tar.gz"
+        aarch64_validation: "arm64.sha512sum"
+        version_pattern: "(\\d+)-(\\d+)"
+        version_template: "$1.$2-proton-anime"
+sources:
+  release:
+    url: "${api}/repos/${repo}/releases/latest"

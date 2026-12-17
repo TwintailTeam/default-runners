@@ -1,0 +1,29 @@
+display_name: "Proton (Wineland)"
+maintainer:
+  name: "nanomatters"
+  source_url: "https://github.com/nanomatters/proton-salkim"
+paths:
+  main_binary: "proton"
+  tool_manifest_file: "toolmanifest.vdf"
+  compatibility_tool_file: "compatibilitytool.vdf"
+  version_file: "version"
+  tracked_files_file: "proton_3.7_tracked_files"
+features:
+  optiscaler: true
+  hdr: true
+  local_shader_cache: true
+  wine_wayland: true
+  dlss_upgrade: true
+  fsr4_upgrade: true
+  mlfg_upgrade: true
+  dxvk_lowlatency: true
+  dxvk_sarek: true
+  xess_upgrade: true
+  ffx3_upgrade: true
+  ffx4_upgrade: true
+  wine_fullscreen_fsr: true
+  wayland_primary_monitor: true
+  wayland_cursor_scale: true
+  wayland_window_slicing: true
+  optiscaler_config: true
+  optiscaler_dll_name: true
