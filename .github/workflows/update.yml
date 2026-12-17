@@ -1,0 +1,39 @@
+name: Default runners
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: Branch to encode, empty for all runner branches
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  encode:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        branch: ${{ fromJSON(inputs.branch && format('["{0}"]', inputs.branch) || '["linux"]') }}
+    concurrency:
+      group: ${{ github.workflow }}-${{ matrix.branch }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ matrix.branch }}
+      - uses: TwintailTeam/mobius-action@v1.0.0
+        with:
+          configs: configs
+          repository: runners
+      - env:
+          BRANCH: ${{ matrix.branch }}
+        run: |
+          git config user.name "MinlorAssistant"
+          git config user.email "assistant@minlor.net"
+          git add -A -- '*.ttm' repository.json
+          git diff --cached --quiet || { git commit -m "Automated: update runner manifests" && git push origin "HEAD:$BRANCH"; }
