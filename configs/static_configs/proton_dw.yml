@@ -21,6 +21,7 @@ features:
   dxvk_lowlatency: true
   dxvk_sarek: true
   xess_upgrade: true
+  x11_exclusive: true
   ffx3_upgrade: true
   ffx4_upgrade: true
   wine_fullscreen_fsr: true
@@ -28,3 +29,8 @@ features:
   optiscaler_config: true
   optiscaler_dll_name: true
   dxvk_gplasync: true
+feature_blacklist:
+  - WINE_ENABLE_DISCONNECT
+  - WINE_ENABLE_TIMEOUT_FIX
+  - PROTON_ENABLE_INT3_HACK
+  - WINE_SERVICES_SESSION0
