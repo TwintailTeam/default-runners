@@ -26,10 +26,6 @@
       "id": "proton_twintail"
     },
     {
-      "display_name": "Proton (Anime)",
-      "id": "proton_anime"
-    },
-    {
       "display_name": "Proton (GE)",
       "id": "proton_ge"
     },
@@ -52,6 +48,10 @@
     {
       "display_name": "Proton (DW)",
       "id": "proton_dw"
+    },
+    {
+      "display_name": "Proton (Anime)",
+      "id": "proton_anime"
     }
   ]
 }
