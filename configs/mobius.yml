@@ -22,3 +22,4 @@ repositories:
     entry:
       display_name: "@name"
       id: "@id"
+    order: [proton_cachyos, proton_twintail, proton_anime, proton_ge, proton_em, proton_vanilla, proton_wineland, proton_umu, proton_dw]
